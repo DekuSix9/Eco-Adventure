@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Mountain Treks",
+    "img": "https://images.unsplash.com/photo-1568345835090-e48fb14389db?q=80&w=1331&auto=format&fit=crop",
+    "ecoFeatures": ["Low-impact trails", "Reusable resources"]
+  },
+  {
+    "id": 2,
+    "title": "Ocean Dive",
+    "img": "https://images.unsplash.com/photo-1626234151148-67eef56d0a34?q=80&w=1170&auto=format&fit=crop",
+    "ecoFeatures": ["Eco-friendly diving gear", "Marine preservation"]
+  },
+  {
+    "id": 3,
+    "title": "Forest Expedition",
+    "img": "https://plus.unsplash.com/premium_photo-1732118610110-2a03eb292cd7?q=80&w=1171&auto=format&fit=crop",
+    "ecoFeatures": ["Guided tours", "No litter policy"]
+  },
+  {
+    "id": 4,
+    "title": "Wildlife Safari",
+    "img": "https://images.unsplash.com/photo-1485321586038-4cc99992a06f?q=80&w=1170&auto=format&fit=crop",
+    "ecoFeatures": ["Safe distance observation", "Conservation support"]
+  }
+]

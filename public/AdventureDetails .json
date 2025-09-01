@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Mountain Treks",
+    "img": "https://images.unsplash.com/photo-1568345835090-e48fb14389db?q=80&w=1331&auto=format&fit=crop",
+    "description": "Experience breathtaking mountain landscapes while following eco-friendly trails.",
+    "ecoFeatures": ["Low-impact trails", "Reusable resources", "Leave no trace policy"],
+    "includedItems": ["Guide", "Safety gear", "Snacks", "Water bottle"],
+    "location": "Himalayas, Nepal",
+    "duration": "5 days",
+    "cost": "$500",
+    "level": "Moderate",
+    "maxGroupSize": 12,
+    "specialInstructions": "Wear comfortable hiking shoes and bring a reusable water bottle.",
+    "talkWithExpert": true
+  },
+  {
+    "id": 2,
+    "title": "Ocean Dive",
+    "img": "https://images.unsplash.com/photo-1626234151148-67eef56d0a34?q=80&w=1170&auto=format&fit=crop",
+    "description": "Explore underwater life while supporting marine preservation efforts.",
+    "ecoFeatures": ["Eco-friendly diving gear", "Marine preservation", "No coral damage"],
+    "includedItems": ["Dive instructor", "Diving equipment", "Underwater camera"],
+    "location": "Great Barrier Reef, Australia",
+    "duration": "2 days",
+    "cost": "$350",
+    "level": "Beginner",
+    "maxGroupSize": 8,
+    "specialInstructions": "Bring your swimsuit and follow dive safety rules.",
+    "talkWithExpert": true
+  },
+  {
+    "id": 3,
+    "title": "Forest Expedition",
+    "img": "https://plus.unsplash.com/premium_photo-1732118610110-2a03eb292cd7?q=80&w=1171&auto=format&fit=crop",
+    "description": "Immerse yourself in dense forests and learn about wildlife conservation.",
+    "ecoFeatures": ["Guided tours", "No litter policy", "Wildlife observation"],
+    "includedItems": ["Guide", "Binoculars", "Camping equipment", "Food & water"],
+    "location": "Amazon Rainforest, Brazil",
+    "duration": "4 days",
+    "cost": "$450",
+    "level": "Moderate",
+    "maxGroupSize": 10,
+    "specialInstructions": "Wear long sleeves to protect from insects and bring a camera.",
+    "talkWithExpert": true
+  },
+  {
+    "id": 4,
+    "title": "Wildlife Safari",
+    "img": "https://images.unsplash.com/photo-1485321586038-4cc99992a06f?q=80&w=1170&auto=format&fit=crop",
+    "description": "Observe wildlife in their natural habitat while supporting conservation programs.",
+    "ecoFeatures": ["Safe distance observation", "Conservation support", "No feeding animals"],
+    "includedItems": ["Safari vehicle", "Guide", "Binoculars", "Meals"],
+    "location": "Serengeti, Tanzania",
+    "duration": "3 days",
+    "cost": "$600",
+    "level": "Easy",
+    "maxGroupSize": 6,
+    "specialInstructions": "Bring sun protection and wear neutral-colored clothes.",
+    "talkWithExpert": true
+  }
+]
